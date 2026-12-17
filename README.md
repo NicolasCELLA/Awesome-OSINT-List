@@ -1504,6 +1504,7 @@ custom made google search engine for perticular fields
 - [Pixabay](https://pixabay.com/images/search/) - Free Image gallery.
 - [picarta.ai](https://www.picarta.ai/) - Find where a photo has been taken using AI.
 - [Oceanir](https://oceanir.ai/) - Estimates photo locations from visible clues without GPS metadata. Freemium; results require independent verification.
+- [QR Code AI Scanner](https://qrcode-ai.com/en-US/qr-code-scanner) - Reads QR codes from photos, screenshots or a camera, decoded locally in the browser without an account.
 
 ### Music
 
